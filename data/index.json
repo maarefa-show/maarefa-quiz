@@ -1,0 +1,61 @@
+{
+ "version": 2,
+ "updated": "2026-12-09",
+ "categories": [
+  {
+   "id": "geography",
+   "name": "جغرافيا",
+   "file": "data/geography.json",
+   "count": 873,
+   "easy": 274,
+   "medium": 365,
+   "hard": 234
+  },
+  {
+   "id": "history",
+   "name": "تاريخ",
+   "file": "data/history.json",
+   "count": 544,
+   "easy": 191,
+   "medium": 67,
+   "hard": 286
+  },
+  {
+   "id": "tech",
+   "name": "تقنية",
+   "file": "data/tech.json",
+   "count": 470,
+   "easy": 120,
+   "medium": 196,
+   "hard": 154
+  },
+  {
+   "id": "selfdev",
+   "name": "تطوير ذات",
+   "file": "data/selfdev.json",
+   "count": 238,
+   "easy": 78,
+   "medium": 151,
+   "hard": 9
+  },
+  {
+   "id": "general",
+   "name": "معلومات عامة",
+   "file": "data/general.json",
+   "count": 307,
+   "easy": 271,
+   "medium": 35,
+   "hard": 1
+  },
+  {
+   "id": "egypt",
+   "name": "مصر والعالم",
+   "file": "data/egypt.json",
+   "count": 350,
+   "easy": 156,
+   "medium": 178,
+   "hard": 16
+  }
+ ],
+ "total": 2782
+}

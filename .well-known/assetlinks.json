@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "dev.pages.maarefaquiz.twa",
+        "sha256_cert_fingerprints": ["56:B1:37:EC:D3:F2:AF:60:C6:AE:5D:94:67:B6:A6:AA:65:1E:03:26:4A:1D:BC:8D:9D:E7:6B:05:F5:E4:B8:03"]
+      }
+    }]
